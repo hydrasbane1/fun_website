@@ -2,7 +2,8 @@ CREATE TABLE users(
 	user_id serial PRIMARY KEY,
 	username varchar(30),
 	email varchar(254),
-	password varchar(128)
+	password varchar(128),
+	img_url text
 );
 CREATE TABLE blog_posts(
 	post_id serial PRIMARY KEY,

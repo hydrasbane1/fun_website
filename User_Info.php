@@ -18,11 +18,11 @@
 		<?php include($_SERVER["DOCUMENT_ROOT"]."/PhP_modules/Menubar.php")?>
 
 		<div id=MainContent>
-			
+
 			<?php include($_SERVER["DOCUMENT_ROOT"]."/PhP_modules/Sidebar.php")?>
 
 			<div id="mainText"u>
-				
+
 				<div>
 					<img src = <?php echo($User[4])?>></img>
 					<p>the users picture is: <?php echo($User[4])?></p>
@@ -33,7 +33,7 @@
 					<p>your name is: <?php echo($User[1]);?></p>
 					<p>your email is: <?php echo($User[2]);?></p>
 				</div>
-			
+
 			</div>
 		</div>
 	</body>

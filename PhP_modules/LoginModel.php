@@ -1,6 +1,8 @@
 <?PHP
 $pdo = require 'DB.php';
+//check_for_table("users");
 class LoginModel{
+
 	public function createUser($username, $password, $email, $profile){
 		global $pdo;
 		$target_dir = "User_pictures/";
@@ -26,7 +28,6 @@ class LoginModel{
 				} else {
 				}
 			}
-			
 		}else{
 		}
 		$sql = "INSERT INTO users (username, password, email, img_url) VALUES (?, ?, ?, ?)";
@@ -43,7 +44,7 @@ class LoginModel{
 		$stmt->execute([$username]);
 		$thng = $stmt->fetchAll();
 		if($thng != NULL){
-			$output = -1;
+			$output = -4;
 		}else{
 			$output = -3;
 		}
@@ -53,11 +54,13 @@ class LoginModel{
 			if (hash_equals(Hash("sha512",$password),$i[3])){
 				error_log("we are in" . "\n",3,"logging.log");
 				return($i[0]);
+			}else{
+				error_log("$i[2].doesnt fit \n",3,"logging.log");
 			}
 		}
 		return($output);
 	}
-// get UserByID returns a 2 dimentional array which contains the list of 
+// get UserByID returns a 2 dimentional array which contains the list of
 	public function getUserByID($ID){
 		if ($ID == null or $ID == -1){
 			return(array(array("none","none")));
@@ -67,7 +70,8 @@ class LoginModel{
 		$stmt = $pdo->prepare($sql);
 		$stmt->execute([$ID]);
 		$output = $stmt->fetchAll();
-		error_log($output[0] . "\n",3,"logging.log");
+		//error_log($output[0] . "\n",3,"logging.log");
+		//printf("USER GOTTEN BY ID");
 		return($output);
 	}
 

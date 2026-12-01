@@ -18,7 +18,7 @@
 		<?php include($_SERVER["DOCUMENT_ROOT"]."/PhP_modules/Menubar.php")?>
 
 		<div id=MainContent>
-			
+
 			<?php include($_SERVER["DOCUMENT_ROOT"]."/PhP_modules/Sidebar.php")?>
 
 			<div id="mainText">
@@ -34,14 +34,16 @@
 				</div>
 				<div>
 					<H3>here is the URL file path</H3>
-					<p>your file path is: 
+					<p>your file path is:
 						<?php foreach($_SESSION as $x => $y){
 							echo "$x: $y <br>";
 						}
 						?>
+						checking for tables:
+						<?php if(check_for_user_table()){echo("true");}else{echo("false");}; ?>
 					</p>
 				</div>
-			
+
 			</div>
 		</div>
 	</body>

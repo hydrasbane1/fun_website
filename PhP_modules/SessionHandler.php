@@ -8,7 +8,7 @@ $LM = new LoginModel();
 if(!array_key_exists('userID',$_SESSION)){
 	$_SESSION['userID'] = -1;
 }
-echo($_SESSION['userID']);
 $Userlist = $LM->getUserByID($_SESSION['userID']);
 $User = $Userlist[0];
+echo($_SESSION['userID']);
 ?>
