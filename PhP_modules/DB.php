@@ -27,6 +27,18 @@ function check_for_user_table(){
 	return true;
 }
 
+function check_for_blog_table(){
+	global $pdo;
+	$sql = "SELECT 1 FROM blog_posts LIMIT 1";
+	$stmt = $pdo->prepare($sql);
+	try {
+		$stmt->execute();
+	}catch (Exception $e){
+		return false;
+	}
+	return true;
+}
+
 function make_user_table(){
 	global $pdo;
 	$sql = "CREATE TABLE users(
@@ -36,6 +48,20 @@ function make_user_table(){
 		password varchar(128),
 		img_url text
 	)";
+	$stmt = $pdo->prepare($sql);
+	$stmt->execute();
+}
+
+function make_blog_table(){
+	global $pdo;
+	$sql = "CREATE TABLE blog_posts(
+		post_id serial PRIMARY KEY,
+		author_id integer,
+		post_reply integer,
+		title varchar(30),
+		content text,
+		created_at timestamp(0) DEFAULT CURRENT_TIMESTAMP
+	);";
 	$stmt = $pdo->prepare($sql);
 	$stmt->execute();
 }
@@ -58,8 +84,12 @@ function connect(string $servertype, string $host,string $port, string $db, stri
 }
 
 $pdo = connect($servertype, $host,$port, $db, $user, $password);
+
 if(!check_for_user_table()){
 	make_user_table();
+}
+if(!check_for_blog_table()){
+	make_blog_table();
 }
 
 

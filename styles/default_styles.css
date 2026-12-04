@@ -91,7 +91,8 @@ a{
 	margin:0px;
 	min-width:150px;
 	border-top-style:none;
-	border: 3pt solid purple;
+	border: 0pt none black;
+	/*border: 3pt solid purple;*/
 }
 #sideBar ul{
 	list-style:circle inside url("../pictures/sabbat2.png");
@@ -115,7 +116,8 @@ a{
 	float:right;
 	width:calc(min(100% - 150px,85%) - 17px);
 	min-width:100px;
-	border: 3pt solid red;
+	border: 0pt none black;
+	/*border: 3pt solid red;*/
 	background: none;
 	padding-right:0px;
 	padding-left:0px;

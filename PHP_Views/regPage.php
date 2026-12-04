@@ -27,7 +27,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
 	</head>
 <body>
 	<div>
-	<form action='regPage.php' method="POST" enctype="multipart/form-data">
+	<form method="POST" enctype="multipart/form-data">
 			<label for="username">Username:</label>
 			<input type="text" id="username" name="username" required>
 			<br>
@@ -35,7 +35,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
 			<input type="text" id="password" name="password" required>
 			<br>
 			<label for="email">Email:</label>
-			<input type="text" id="email" name="email" required>
+			<input type="text" id="email" name="email">
 			<br>
 			<label for="ProfileP">Profile Picture:</label>
 			<input type="file" id="ProfileP" name="ProfileP">

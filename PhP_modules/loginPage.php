@@ -12,7 +12,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
 	$loginModel = new LoginModel();
 	$output = $loginModel->checkUser($username, $password);
 	$_SESSION['userID'] = $output;
-	header('Location: ../User_Info.php');
+	header('Location: ../User_Info');
 	exit();
 }
 ?>
@@ -25,7 +25,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
 	<?php
 		if($User[1] != "none"){
 		echo('<div style = "padding:0px; display:inline-block; outline:0px dotted red; width:inherit; height:inherit;">
-				<a style = "height:inherit;" href = "User_Info.php">
+				<a style = "height:inherit;" href = "User_Info">
 					<img src = "'. $User[4] .'" style = "height:100%; width:self.height;">
 					</img>
 				</a>
@@ -48,7 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
 				<input type="text" id="password" name="password" required>
 				<br>
 				<button type="submit">login</button>
-				<a href = "../regPage.php">register!</a>
+				<a href = "../regPage">register!</a>
 				</form>
 			</div>');
 		}

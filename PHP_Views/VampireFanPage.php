@@ -26,10 +26,10 @@
 			<?php
 			$number = "third";
 			echo "<H2 id =\"subtitleTest\">This is created with PHP</H2>";
-			echo "<p>this is a paragraph made with PHP it is the" . $number ." Div </p>";			
+			echo "<p>this is a paragraph made with PHP it is the" . $number ." Div </p>";
 			?>
 			</div>
-	
+
 		</div>
 	</body>
 </html>
