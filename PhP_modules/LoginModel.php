@@ -1,5 +1,5 @@
 <?PHP
-$pdo = require 'DB.php';
+$pdo = require_once('DB.php');
 //check_for_table("users");
 class LoginModel{
 

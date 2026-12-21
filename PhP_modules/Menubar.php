@@ -37,21 +37,7 @@ class menuBar{
 }
 
 
-$MainArray = array(
-		new menuItem("vtm fan page","VampireFanPage"),
-		new menuItem("3D Testing","3DTesting"),
-		new menuItem("about me!","aboutMe"),
-		new menuItem("Create Account","regPage")
-);
-$sideArray = array(
-		new menuItem("thing1","VampireFanPage"),
-		new menuItem("thing2","3DTesting"),
-		new menuItem("thing3","aboutMe"),
-		new menuItem("thing4","regPage")
-);
 
-$mainBar = new menuBar($MainArray,"menuBar");
-$sideBar = new menuBar($sideArray,"sideBar");
 
 
 ?>

@@ -4,7 +4,26 @@
 		<link rel="stylesheet" href="../styles/default_styles.css">
 		<script type="text/javascript" src="../js/index.js"></script>
 		<meta http-equiv="Cache-Control" content="no-store"/>
-		<?php include($_SERVER["DOCUMENT_ROOT"]."/PhP_modules/Menubar.php")?>
+		<?php
+			include($_SERVER["DOCUMENT_ROOT"]."/PhP_modules/Menubar.php");
+
+			$MainArray = array(
+					new menuItem("vtm fan page","VampireFanPage"),
+					new menuItem("3D Testing","3DTesting"),
+					new menuItem("about me!","aboutMe"),
+					new menuItem("Create Account","regPage"),
+					new menuItem("My Blog","Blog")
+			);
+			$sideArray = array(
+					new menuItem("thing1","VampireFanPage"),
+					new menuItem("thing2","3DTesting"),
+					new menuItem("thing3","aboutMe"),
+					new menuItem("thing4","regPage")
+			);
+
+			$mainBar = new menuBar($MainArray,"menuBar");
+			$sideBar = new menuBar($sideArray,"sideBar");
+		?>
 	</head>
 	<body>
 		<div id=titleBar>

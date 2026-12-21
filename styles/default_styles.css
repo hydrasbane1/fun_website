@@ -11,7 +11,7 @@ body{
 	height:1000px;
 }
 div{
-	border: 3pt solid black;
+	border: 2pt solid black;
 	margin:0px;
 	background-color: #006600;
 	padding: 20px;
@@ -24,7 +24,7 @@ a{
 	color:black;
 }
 .login{
-	border-style:solid;
+	/*border-style:solid;*/
 	float:right;
 	padding:0px;
 	margin:0px;
@@ -101,7 +101,7 @@ a{
 }
 #sideBar li{
 	max-width:100%;
-	border: 1pt solid black;
+	/*border: 1pt solid black;*/
 	height: 60px;
 	font-size:30px;
 	position:relative;
@@ -116,7 +116,7 @@ a{
 	float:right;
 	width:calc(min(100% - 150px,85%) - 17px);
 	min-width:100px;
-	border: 0pt none black;
+	/*border: 0pt none black;*/
 	/*border: 3pt solid red;*/
 	background: none;
 	padding-right:0px;
@@ -126,7 +126,6 @@ a{
 	margin-top:20px;
 	width:calc(100% - padding - 3px);
 	float: top;
-	display:block;
 }
 @media screen and (max-width: 1000px) {
   #sideBar {
@@ -140,4 +139,44 @@ a{
   	padding-right:0px;
 		padding-left:0px;
   }
+}
+
+.Blog{
+	background-color: #007700;
+
+
+}
+.Blog img{
+	height:100px;
+	width:100px;
+	display: inline-block;
+	padding:0px;
+	margin:3pt;
+}
+.Blog h3{
+	font-size:16pt;
+	margin:3pt;
+}
+.Blog h4{
+	margin: 3pt;
+	font-size:12pt;
+}
+.Blog div{
+	margin-top: 3px;
+	padding:0px;
+	margin:3pt;
+	background-color:#99ff99;
+	display: inline-block;
+}
+.Blog .Blog_info{
+	width:calc(80% - 100px);
+}
+.Blog p{
+	font-size:12pt;
+}
+.BlogInput{
+	background-color: #007700
+}
+.BlogInput textarea{
+	width:100%;
 }

@@ -1,5 +1,5 @@
 <?PHP
-include($_SERVER["DOCUMENT_ROOT"].'/PhP_modules/SessionHandler.php');
+require_once($_SERVER["DOCUMENT_ROOT"].'/PhP_modules/SessionHandler.php');
 $request = $_SERVER['REQUEST_URI'];
 
 $Folder = '/PHP_Views/';
@@ -28,6 +28,10 @@ switch ($request) {
 	case '/regPage':
 			//echo(__DIR__.$Folder.'\regPage.php');
 			require __DIR__.$Folder.'regPage.php';
+			break;
+	case '/Blog':
+			$content  = __DIR__.$Modules.'Blog.php';
+			require __DIR__.$Folder.'mainView.php';
 			break;
 	default:
 		$content = __DIR__.$Modules.'HomeModule.php';
