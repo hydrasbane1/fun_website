@@ -8,11 +8,11 @@
 			include($_SERVER["DOCUMENT_ROOT"]."/PhP_modules/Menubar.php");
 
 			$MainArray = array(
-					new menuItem("vtm fan page","VampireFanPage"),
-					new menuItem("3D Testing","3DTesting"),
-					new menuItem("about me!","aboutMe"),
-					new menuItem("Create Account","regPage"),
-					new menuItem("My Blog","Blog")
+					//new menuItem("vtm fan page","VampireFanPage"),
+					//new menuItem("3D Testing","3DTesting"),
+					new menuItem("about me!","/aboutMe"),
+					new menuItem("Create Account","/regPage"),
+					new menuItem("My Blog","/Blog/1")
 			);
 			$sideArray = array(
 					new menuItem("thing1","VampireFanPage"),
@@ -27,15 +27,12 @@
 	</head>
 	<body>
 		<div id=titleBar>
-			<a href="index"><H1>Hydra's Rest</H1></a>
+			<a href="/index"><H1>Hydra's Rest</H1></a>
 			<div class = "login">
 				<?php include($_SERVER["DOCUMENT_ROOT"]."/PhP_modules/loginPage.php")?>
 			</div>
 		</div>
-
-
 		<?php echo($mainBar->print()); ?>
-
 		<div id=MainContent>
 
 			<?php echo($sideBar->print());?>

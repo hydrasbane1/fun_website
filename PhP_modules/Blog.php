@@ -14,12 +14,12 @@ class BlogPosts{
     $this->title = $title;
     $this->text = $text;
     $this->time = $time;
-    $this->image = $image;
+    $this->image = "/".$image;
   }
   function print(){
     echo("
       <div class='Blog'>
-        <img src = '$this->image'></img>
+        <img src = '$this->image'/>
         <div class='Blog_info'>
           <h3>$this->title</h3>
           <h4>$this->Author</h4>
@@ -70,11 +70,15 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
     $BM -> delete_blog_post($_POST['ID']);
   }
 }
+$Posts = "";
+$Posts = $BM->get_blog_posts_by_user($UID);
+
+if($UID == $_SESSION['userID']){
+  $BI = new BlogInput();
+  $BI->print();
+}
 
 
-$Posts = $BM->get_blog_posts_by_user($_SESSION['userID']);
-$BI = new BlogInput();
-$BI->print();
 $VisPosts = array();
 foreach($Posts as $Value){
   $Userlist = $LM->getUserByID($Value[1]);

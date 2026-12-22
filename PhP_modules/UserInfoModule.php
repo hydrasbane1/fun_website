@@ -1,6 +1,6 @@
 <div>
-  <img src = <?php echo($User[4])?>></img>
-  <p>the users picture is: <?php echo($User[4])?></p>
+  <img style ="height:200px; width:200px;" src = <?php echo("'/".$User[4])."'"?>></img>
+  <p>the users picture is: <?php echo("/".$User[4])?></p>
 </div>
 <div>
   <h3></h3>

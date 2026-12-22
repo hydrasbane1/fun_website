@@ -38,8 +38,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST'){
 	<?php
 		if($_SESSION['userID'] > 0){
 		echo('<div style = "padding:0px; display:inline-block; outline:0px dotted red; width:inherit; height:inherit;">
-				<a style = "height:inherit;" href = "User_Info">
-					<img src = "'. $User[4] .'" style = "height:100%; width:self.height;">
+				<a style = "height:inherit;" href = "/User_Info">
+					<img src = "/'. $User[4] .'" style = "height:100%; width:self.height;">
 					</img>
 				</a>
 				<div style = "height:95%; width:60%; float:right; padding:0px; outline:0px dotted red;">
