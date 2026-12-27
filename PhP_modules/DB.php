@@ -83,17 +83,24 @@ function connect(string $servertype, string $host,string $port, string $db, stri
 	}
 }
 
-$pdo = connect($servertype, $host,$port, $db, $user, $password);
 
-if(!check_for_user_table()){
-	make_user_table();
+
+try{
+	$pdo = connect($servertype, $host,$port, $db, $user, $password);
+	if(!check_for_user_table()){
+		make_user_table();
+	}
+	if(!check_for_blog_table()){
+		make_blog_table();
+	}
+	return $pdo;
+} catch (Exception $e) {
+	echo("Caught exception".$e->getMessage()."\n");
 }
-if(!check_for_blog_table()){
-	make_blog_table();
-}
 
 
-return $pdo;
+
+
 
 
 
