@@ -15,10 +15,10 @@
 					new menuItem("My Blog","/Blog/1")
 			);
 			$sideArray = array(
-					new menuItem("thing1","VampireFanPage"),
-					new menuItem("thing2","3DTesting"),
-					new menuItem("thing3","aboutMe"),
-					new menuItem("thing4","regPage")
+					new menuItem("thing1","/VampireFanPage"),
+					new menuItem("thing2","/3DTesting"),
+					new menuItem("thing3","/aboutMe"),
+					new menuItem("thing4","/regPage")
 			);
 
 			$mainBar = new menuBar($MainArray,"menuBar");
