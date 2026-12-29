@@ -26,18 +26,18 @@ switch ($subRequest[1]) {
 	case 'User_Info':
 			//echo(__DIR__.$Folder.'\User_Info.php');
 			$content = __DIR__.$Modules.'UserInfoModule.php';
-			require __DIR__.$Folder.'mainView.php';
+			require __DIR__.$Folder.'MainView.php';
 			break;
 	case 'regPage':
 			//echo(__DIR__.$Folder.'\regPage.php');
 			$content =  __DIR__.$Folder.'regPage.php';
-			require __DIR__.$Folder.'mainView.php';
+			require __DIR__.$Folder.'MainView.php';
 			break;
 	case 'Blog':
 			$UID = $subRequest[2];
 			(int) $UID;
 			$content  = __DIR__.$Modules.'Blog.php';
-			require __DIR__.$Folder.'mainView.php';
+			require __DIR__.$Folder.'MainView.php';
 			break;
 	default:
 		$content = __DIR__.$Modules.'HomeModule.php';
